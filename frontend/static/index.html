@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adat Generátor és Vizualizáció</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Adat Vizualizáció</h1>
+            <p>Generálj szintetikus felhasználói adatokat és nézd meg az eloszlást!</p>
+        </header>
+
+        <section class="controls">
+            <button id="generateBtn" class="btn primary">Adatok Generálása</button>
+            <button id="resetBtn" class="btn danger">Visszaállítás</button>
+            <span id="status" class="status-text">Összesen: 0 felhasználó</span>
+        </section>
+
+        <main class="dashboard">
+            <div class="chart-container">
+                <h3>Életkor Eloszlás</h3>
+                <canvas id="ageChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h3>Származási Országok</h3>
+                <canvas id="countryChart"></canvas>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
