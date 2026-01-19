@@ -89,17 +89,25 @@ header p {
 
 .btn {
     padding: 12px 28px;
-    border: 1px solid var(--primary);
-    background: transparent;
+    border: 2px solid var(--primary);
+    background: rgba(252, 238, 10, 0.1);
     color: var(--primary);
     font-family: 'Orbitron', sans-serif;
     font-weight: 700;
     font-size: 0.9rem;
     text-transform: uppercase;
     cursor: pointer;
-    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    transition: all 0.2s ease;
     position: relative;
     overflow: hidden;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 15% 100%, 0 85%);
+}
+
+.btn.primary {
+    background: var(--primary);
+    color: #000;
+    box-shadow: 0 0 15px rgba(252, 238, 10, 0.4);
+    animation: pulse 2s infinite;
 }
 
 .btn::after {
@@ -210,6 +218,20 @@ header p {
 .glitch-active {
     animation: glitch 0.3s infinite;
     color: var(--danger) !important;
+}
+
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 5px rgba(252, 238, 10, 0.4);
+    }
+
+    50% {
+        box-shadow: 0 0 20px rgba(252, 238, 10, 0.7);
+    }
+
+    100% {
+        box-shadow: 0 0 5px rgba(252, 238, 10, 0.4);
+    }
 }
 
 @media (max-width: 600px) {

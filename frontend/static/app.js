@@ -31,28 +31,28 @@ function renderAgeChart(ageDist) {
             datasets: [{
                 label: 'Felhasználók száma',
                 data: values,
-                backgroundColor: 'rgba(0, 255, 255, 0.6)',
-                borderColor: '#0ff',
+                backgroundColor: '#fcee0a', // CP Yellow
+                borderColor: '#ff003c', // CP Red
                 borderWidth: 2,
-                borderRadius: 4,
-                hoverBackgroundColor: 'rgba(0, 255, 255, 0.8)',
+                borderRadius: 0,
+                hoverBackgroundColor: '#ff003c',
             }]
         },
         options: {
             responsive: true,
             plugins: {
                 legend: {
-                    labels: { color: '#e0e0e0', font: { family: 'Rajdhani', size: 14 } }
+                    labels: { color: '#fcee0a', font: { family: 'Rajdhani', size: 14, weight: 'bold' } }
                 }
             },
             scales: {
                 y: {
                     beginAtZero: true,
-                    ticks: { color: '#888', stepSize: 1 },
-                    grid: { color: 'rgba(0, 255, 255, 0.1)' }
+                    ticks: { color: '#fcee0a', stepSize: 1 },
+                    grid: { color: 'rgba(252, 238, 10, 0.1)' }
                 },
                 x: {
-                    ticks: { color: '#888' },
+                    ticks: { color: '#fcee0a' },
                     grid: { display: false }
                 }
             }
@@ -74,17 +74,17 @@ function renderCountryChart(countryDist) {
             datasets: [{
                 data: values,
                 backgroundColor: [
-                    'rgba(255, 0, 85, 0.7)',  // Neon Red
-                    'rgba(0, 255, 255, 0.7)', // Neon Cyan
-                    'rgba(240, 0, 240, 0.7)', // Neon Magenta
-                    'rgba(188, 19, 254, 0.7)',// Neon Purple
-                    'rgba(57, 255, 20, 0.7)', // Neon Green
-                    'rgba(255, 255, 0, 0.7)', // Neon Yellow
-                    'rgba(255, 110, 0, 0.7)', // Neon Orange
-                    'rgba(0, 100, 255, 0.7)'  // Electric Blue
+                    '#ff003c', // Red
+                    '#fcee0a', // Yellow
+                    '#00f0ff', // Electric Blue
+                    '#39ff14', // Neon Green
+                    '#ff00ff', // Magenta
+                    '#ff9900', // Orange
+                    '#ffffff', // White
+                    '#444444'  // Dark Gray
                 ],
-                borderColor: '#050505',
-                borderWidth: 2
+                borderColor: '#000000',
+                borderWidth: 3
             }]
         },
         options: {
@@ -92,7 +92,7 @@ function renderCountryChart(countryDist) {
             plugins: {
                 legend: {
                     position: 'bottom',
-                    labels: { color: '#e0e0e0', font: { family: 'Rajdhani', size: 12 } }
+                    labels: { color: '#fcee0a', font: { family: 'Rajdhani', size: 12, weight: 'bold' } }
                 }
             }
         }
